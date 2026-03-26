@@ -31,8 +31,8 @@ def _(Path, anywidget, traitlets, treescope):
     _here = Path(__file__).parent
 
     class TreescopeWidget(anywidget.AnyWidget):
-        _esm = _here / "treescope_widget.js"
-        _css = _here / "treescope_widget.css"
+        _esm = _here / "mowidgets" / "static" / "treescope_widget.js"
+        _css = _here / "mowidgets" / "static" / "treescope_widget.css"
         html_content = traitlets.Unicode("").tag(sync=True)
 
     def treescope_show(obj, autovisualize=True, **kwargs):

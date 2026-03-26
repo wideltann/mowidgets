@@ -59,7 +59,18 @@ function render({ model, el }) {
       // then measure the actual content height and set iframe to that.
       '  frameElement.style.height = "10px";' +
       '  var h = document.body.scrollHeight;' +
-      '  if (h > 0) { frameElement.style.height = h + "px"; }' +
+      '  if (h > 0) {' +
+      '    var maxH = 600;' +
+      '    if (h > maxH) {' +
+      '      frameElement.style.height = maxH + "px";' +
+      '      document.documentElement.style.overflow = "auto";' +
+      '      document.body.style.overflow = "auto";' +
+      '    } else {' +
+      '      frameElement.style.height = h + "px";' +
+      '      document.documentElement.style.overflow = "hidden";' +
+      '      document.body.style.overflow = "hidden";' +
+      '    }' +
+      '  }' +
       '}' +
       'setInterval(resize, 300);' +
       'setTimeout(resize, 100);' +

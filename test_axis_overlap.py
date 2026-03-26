@@ -56,7 +56,7 @@ def test_padding_fix_in_widget_js():
     """Test that treescope_widget.js injects the padding fix for axis labels."""
     from pathlib import Path
     
-    widget_js = (Path(__file__).parent / "treescope_widget.js").read_text()
+    widget_js = (Path(__file__).parent / "mowidgets" / "static" / "treescope_widget.js").read_text()
     
     # Must inject padding-top on .arrayviz_container into shadow DOM
     assert "arrayviz_container" in widget_js, \
