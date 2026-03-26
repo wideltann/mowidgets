@@ -2,6 +2,18 @@
 
 Collection of anywidgets for marimo notebooks.
 
+## Install
+
+```bash
+pip install mowidgets
+```
+
+Or install directly from GitHub:
+
+```bash
+pip install git+https://github.com/wideltann/mowidgets.git
+```
+
 ## Widgets
 
 ### TreescopeWidget
@@ -14,10 +26,4 @@ from mowidgets import treescope_show
 
 widget = mo.ui.anywidget(treescope_show(my_object))
 widget
-```
-
-## Install
-
-```bash
-pip install mowidgets
 ```
