@@ -1,1 +1,6 @@
 __marimo__/
+__marimo__/
+.venv/
+uv.lock
+__pycache__/
+.pytest_cache/
